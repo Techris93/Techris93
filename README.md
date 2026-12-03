@@ -21,12 +21,19 @@ My work combines malware analysis, software-supply-chain security, machine learn
 
 ## Research interests
 
-- Evidence-grounded generative and agentic AI for cybersecurity
-- Malware classification and software-supply-chain threat analysis
-- Causal, explainable, and uncertainty-aware machine learning
-- Knowledge representation, provenance, and formal reasoning for reliable systems
-- Human oversight, abstention, auditability, and rollback in automated decisions
-- Privacy-conscious and local-first security architecture
+**Hardware security**
+
+- Power and electromagnetic side-channel analysis
+- Fault injection: voltage, clock, and electromagnetic
+- Security of classical and post-quantum cryptographic implementations
+- Quantitative, reproducible hardware security assurance
+- ML-assisted leakage detection
+
+**Machine learning and software security**
+
+- Machine learning for security, including malware classification
+- Software-supply-chain security
+- Security operations automation with human oversight
 
 These are active research directions. I distinguish them from capabilities already validated through completed experiments or publications.
 
